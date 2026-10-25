@@ -1,0 +1,233 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mils",
+    "date": "2026-10-25T20:18:31",
+    "ignored_checks": [
+        {
+            "description": "Global label only appears once in the schematic",
+            "key": "single_global_label"
+        },
+        {
+            "description": "Four connection points are joined together",
+            "key": "four_way_junction"
+        },
+        {
+            "description": "SPICE model issue",
+            "key": "simulation_model_issue"
+        },
+        {
+            "description": "Assigned footprint doesn't match footprint filters",
+            "key": "footprint_filter"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.7",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/2c7a28a8-a3e8-4eff-849f-cbf5eb853846",
+            "violations": [
+                {
+                    "description": "The current configuration does not include the symbol library 'Local'",
+                    "items": [
+                        {
+                            "description": "Symbol BT1 [BT1]",
+                            "pos": {
+                                "x": 1100.0,
+                                "y": 2200.0
+                            },
+                            "uuid": "91c34737-1d5c-45b7-8990-57a97ff213b5"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'Local'",
+                    "items": [
+                        {
+                            "description": "Symbol U3 [U3]",
+                            "pos": {
+                                "x": 1800.0,
+                                "y": 3900.0
+                            },
+                            "uuid": "2fea2435-52ee-47d3-b5e0-d4dd795b607e"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'Local'",
+                    "items": [
+                        {
+                            "description": "Symbol U9 [U9]",
+                            "pos": {
+                                "x": 2900.0,
+                                "y": 2100.0
+                            },
+                            "uuid": "10e11fb8-8f2e-4e97-89db-fc06659b14c1"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'Local'",
+                    "items": [
+                        {
+                            "description": "Symbol LS1 [LS1]",
+                            "pos": {
+                                "x": 2900.0,
+                                "y": 7200.0
+                            },
+                            "uuid": "516b48ad-3e37-44ec-a879-aab8827b942e"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'Local'",
+                    "items": [
+                        {
+                            "description": "Symbol SW1 [SW1]",
+                            "pos": {
+                                "x": 4600.0,
+                                "y": 2400.0
+                            },
+                            "uuid": "3aa9c7fb-3d61-4db1-ac1f-675779a72559"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'Local'",
+                    "items": [
+                        {
+                            "description": "Symbol U2 [U2]",
+                            "pos": {
+                                "x": 4700.0,
+                                "y": 3850.0
+                            },
+                            "uuid": "056b32b9-3361-435f-9566-dccadf21333b"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'Local'",
+                    "items": [
+                        {
+                            "description": "Symbol U7 [U7]",
+                            "pos": {
+                                "x": 4700.0,
+                                "y": 5200.0
+                            },
+                            "uuid": "7e76b48d-ff1f-482c-b8c1-8628af115d64"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'Local'",
+                    "items": [
+                        {
+                            "description": "Symbol U8 [U8]",
+                            "pos": {
+                                "x": 4700.0,
+                                "y": 6650.0
+                            },
+                            "uuid": "50e7673e-0e6d-42d4-9024-65cc8d0a321c"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'Local'",
+                    "items": [
+                        {
+                            "description": "Symbol U10 [U10]",
+                            "pos": {
+                                "x": 5500.0,
+                                "y": 2100.0
+                            },
+                            "uuid": "d927edcf-c8bc-4097-9ac5-d209982dd47c"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'Local'",
+                    "items": [
+                        {
+                            "description": "Symbol U1 [U1]",
+                            "pos": {
+                                "x": 7700.0,
+                                "y": 2000.0
+                            },
+                            "uuid": "171f64f9-57e6-4135-ae21-c095745e1d31"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'Local'",
+                    "items": [
+                        {
+                            "description": "Symbol U4 [U4]",
+                            "pos": {
+                                "x": 12500.0,
+                                "y": 1750.0
+                            },
+                            "uuid": "a069e5e7-ca0e-48d2-b49a-8f843f35a5e1"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'Local'",
+                    "items": [
+                        {
+                            "description": "Symbol U5 [U5]",
+                            "pos": {
+                                "x": 12500.0,
+                                "y": 3200.0
+                            },
+                            "uuid": "5d16dd9c-c227-49b9-8fc9-794f72822e0a"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'Local'",
+                    "items": [
+                        {
+                            "description": "Symbol U6 [U6]",
+                            "pos": {
+                                "x": 12500.0,
+                                "y": 4900.0
+                            },
+                            "uuid": "0629bd55-f8ea-45ad-9182-95e64b65f657"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                }
+            ]
+        }
+    ],
+    "source": "esp32s3_camera_node.kicad_sch"
+}

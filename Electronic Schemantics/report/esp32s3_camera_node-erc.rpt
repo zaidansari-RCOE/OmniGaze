@@ -1,0 +1,51 @@
+ERC report (2026-10-25T20:17:37, Encoding UTF8)
+Report includes: Errors, Warnings, Exclusions
+
+***** Sheet /
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Local'
+    ; warning
+    @(1100 mils, 2200 mils): Symbol BT1 [BT1]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Local'
+    ; warning
+    @(1800 mils, 3900 mils): Symbol U3 [U3]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Local'
+    ; warning
+    @(2900 mils, 2100 mils): Symbol U9 [U9]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Local'
+    ; warning
+    @(2900 mils, 7200 mils): Symbol LS1 [LS1]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Local'
+    ; warning
+    @(4600 mils, 2400 mils): Symbol SW1 [SW1]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Local'
+    ; warning
+    @(4700 mils, 3850 mils): Symbol U2 [U2]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Local'
+    ; warning
+    @(4700 mils, 5200 mils): Symbol U7 [U7]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Local'
+    ; warning
+    @(4700 mils, 6650 mils): Symbol U8 [U8]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Local'
+    ; warning
+    @(5500 mils, 2100 mils): Symbol U10 [U10]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Local'
+    ; warning
+    @(7700 mils, 2000 mils): Symbol U1 [U1]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Local'
+    ; warning
+    @(12500 mils, 1750 mils): Symbol U4 [U4]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Local'
+    ; warning
+    @(12500 mils, 3200 mils): Symbol U5 [U5]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Local'
+    ; warning
+    @(12500 mils, 4900 mils): Symbol U6 [U6]
+
+ ** ERC messages: 13  Errors 0  Warnings 13
+
+ ** Ignored checks:
+    - Global label only appears once in the schematic
+    - Four connection points are joined together
+    - SPICE model issue
+    - Assigned footprint doesn't match footprint filters
