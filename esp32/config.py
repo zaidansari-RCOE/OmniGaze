@@ -1,0 +1,60 @@
+﻿"""OmniGaze ESP32-S3-N16R8 board configuration."""
+
+# Board identification from the ESP32-S3-N16R8 module shown as U1.
+BOARD_MODULE = "ESP32-S3-N16R8"
+BOARD_MCU = "ESP32-S3"
+
+# Grove Vision AI V2 UART (U2): ESP32 IO17_TX connects to module RX;
+# ESP32 IO18_RX connects to module TX.
+VISION_AI_UART_TX_PIN = 17
+VISION_AI_UART_RX_PIN = 18
+VISION_AI_UART_ID = 1
+VISION_AI_UART_BAUDRATE = 921600
+VISION_AI_UART_BITS = 8
+VISION_AI_UART_PARITY = None
+VISION_AI_UART_STOP = 1
+# The ESP32 MicroPython port documents UART0, UART1, and UART2. UART1 is the
+# current default; explicit pins above route this port through the GPIO matrix.
+VISION_AI_UART_TIMEOUT_MS = 0
+VISION_AI_UART_TIMEOUT_CHAR_MS = 10
+VISION_AI_UART_RX_BUFFER_SIZE = 32768
+# SSCMA AT documentation specifies CR; set to b"\r\n" if module firmware needs CRLF.
+VISION_AI_COMMAND_TERMINATOR = b"\r"
+VISION_AI_COMMAND_TIMEOUT_MS = 1000
+VISION_AI_INFERENCE_TIMEOUT_MS = 10000
+VISION_AI_MAX_RESPONSE_BYTES = 32768
+# Queue caps raise an explicit overflow error; unmatched entries are not evicted.
+VISION_AI_MAX_RESPONSE_QUEUE = 32
+VISION_AI_MAX_LOG_QUEUE = 32
+
+# microSD SPI module (U7): CS, MOSI, SCK, and MISO connect to ESP32 IO10-IO13.
+MICROSD_SPI_CS_PIN = 10
+MICROSD_SPI_MOSI_PIN = 11
+MICROSD_SPI_SCK_PIN = 12
+MICROSD_SPI_MISO_PIN = 13
+MICROSD_SPI_SLOT = 3  # ESP32-S3 MicroPython slot 3 selects SPI peripheral ID 0.
+MICROSD_SPI_FREQUENCY_HZ = 10000000
+MICROSD_MOUNT_POINT = "/sd"
+
+# MAX98357A I2S amplifier (U8): BCLK, LRC, and DIN connect to IO5-IO7.
+MAX98357A_I2S_BCLK_PIN = 5
+MAX98357A_I2S_LRC_PIN = 6
+MAX98357A_I2S_DIN_PIN = 7
+MAX98357A_I2S_ID = 0
+MAX98357A_I2S_SAMPLE_RATE = 16000
+MAX98357A_I2S_BITS = 16
+MAX98357A_I2S_CHANNEL_FORMAT = "MONO"
+MAX98357A_I2S_BUFFER_SIZE = 8192
+MAX98357A_PLAYBACK_CHUNK_BYTES = 4096
+
+# Shared I2C bus connected to MPU6050 (U4) and both VL53L0X sensors (U5, U6).
+I2C_SDA_PIN = 8
+I2C_SCL_PIN = 9
+
+# MPU6050 (U4) schematic annotation specifies the initial 7-bit address.
+MPU6050_I2C_ADDRESS = 0x68
+
+# VL53L0X XSHUT nets: sensor #1 uses XSHUT1 / ESP32 IO1;
+# sensor #2 uses XSHUT2 / ESP32 IO2.
+VL53L0X_1_XSHUT_PIN = 1
+VL53L0X_2_XSHUT_PIN = 2
