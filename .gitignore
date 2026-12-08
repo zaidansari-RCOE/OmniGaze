@@ -1,0 +1,36 @@
+# Python environments and caches
+.venv/
+**/__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# ESP-IDF generated build output
+firmware/build/
+firmware/build_s3/
+**/sdkconfig.old
+
+# Local credentials and private keys
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+credentials.json
+secrets.json
+
+# Dataset payloads and generated model artifacts
+**/datasets/raw/
+**/datasets/processed/
+**/datasets/**/images/
+**/dataset/images/
+**/dataset/annotations/
+*.tflite
+*.onnx
+*.pth
+*.ckpt
+*.weights
+
+# Common generated training output
+**/runs/
+**/wandb/
